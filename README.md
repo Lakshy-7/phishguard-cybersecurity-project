@@ -1,3 +1,5 @@
+> 🔗 **Live Demo:** https://phishguard-cybersecurity-project.onrender.com — log in with `admin` / `admin123`
+
 🛡️ PhishGuard — AI-Powered Phishing Detection & Awareness Platform
 PhishGuard is a full-stack, locally-runnable cybersecurity platform that uses real Kaggle datasets and machine learning to detect phishing URLs and emails. It includes a phishing simulation trainer, a domain analyzer, bulk scanning, REST API, and a settings/API key management system.
 
